@@ -4,4 +4,4 @@ These tips and tricks are based on pure Bitsy 7.12
 No 3rd-party hacks.
 
 ## Techniques
-[Cutscene dialog](cutscenedialog)
+[Cutscene dialog](cutscenedialog) Taking the action away from the room for the dialog, and then returning.
