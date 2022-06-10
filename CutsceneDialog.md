@@ -1,4 +1,5 @@
 # Adding a dialog in a cutscene style.
+Bitsy 7.12
 
 [[https://david-c14.github.io/BitsyTrix/cutscene.gif|alt=cutscene]]
 
