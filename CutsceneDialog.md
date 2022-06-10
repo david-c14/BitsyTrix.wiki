@@ -2,7 +2,7 @@
 
 [[https://david-c14.github.io/BitsyTrix/cutscene.gif|alt=cutscene]]
 
-See a demonstration [here](https://david-c14.github.io/BitsyTrix/cutscene.html)
+Play a working demonstration [here](https://david-c14.github.io/BitsyTrix/cutscene.html)
 
 This is about adding dialog to the game in a cutscene style, where the main action stops while the dialog takes place. The whole visual appearance of the game changes while the dialog takes place and then returns to the main action when the dialog is completed.
 
