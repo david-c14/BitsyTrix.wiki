@@ -1,6 +1,6 @@
 # Welcome to the BitsyTrix wiki!
 
-These tips and tricks are based on pure Bitsy 7.12   
+These tips and tricks are based on pure [Bitsy 7.12](https://make.bitsy.org)
 No 3rd-party hacks.
 
 ## Techniques
