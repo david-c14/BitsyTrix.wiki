@@ -50,7 +50,7 @@ There are three effects that you can apply to text in bitsy.
 ```
 This is {wvy}Wavy{wvy}.
 This is {shk}Shaky{shk}.
-This is {rbw}Rainbow{shk}.
+This is {rbw}Rainbow{rbw}.
 This is a {shk}{rbw}Shaky Rainbow{rbw}{shk}.
 ```
 
