@@ -7,5 +7,5 @@ No 3rd-party hacks.
 [Text](Simple-Text) Simple text and dialogs
 
 ## Techniques
-[Cutscene dialog](Cutscene Dialog) Taking the action away from the room for the dialog, and then returning.  
-[RPG Style Fight](RPG Fight) A turn based fight using the dialog system.
+[Cutscene dialog](Cutscene-Dialog) Taking the action away from the room for the dialog, and then returning.  
+[RPG Style Fight](RPG-Fight) A turn based fight using the dialog system.
