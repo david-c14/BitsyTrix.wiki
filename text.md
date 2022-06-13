@@ -10,7 +10,7 @@ When bitsy displays dialog, all the sections are text are run together, without 
 
 ## Line breaks
 
-You can add a line break by starting a new line, or be adding the `{br}` function
+You can add a line break by starting a new line, or by adding the `{br}` function
 
 ```
 This is a line
@@ -32,12 +32,12 @@ This is a third page because of the page break
 
 ## Colours
 
-Normally the background colour of text is black, and the text itself is white. You can make colour certain parts of the text by using the `{col1}`, `{col2}` or `{col3}` functions.
+Normally the background colour of text is black, and the text itself is white. You can make colour certain parts of the text by using the `{clr1}`, `{clr2}` or `{clr3}` functions.
 
 ```
-{col1}This is in the room's background colour.{col1}
-{col2}This is in the room's foreground colour, used for tiles.{col2}
-{col3}This is in the room's sprite colour, used for sprites and items.{col3}
+{clr1}This is in the room's background colour.{clr1}
+{clr2}This is in the room's foreground colour, used for tiles.{clr2}
+{clr3}This is in the room's sprite colour, used for sprites and items.{clr3}
 ```
 
 ## Effects
