@@ -63,7 +63,7 @@ You can print images from the paint box within text. These functions use the nam
 
 ```
 {printSprite "avatar"} Hello little kitten
-{printSprint "cat"} Mioaw. I'm thirsty, fetch me a cup of tea {printItem "tea"} and I'll give you this golden key {printItem "key"}
+{printSprite "cat"} Mioaw. I'm thirsty, fetch me a cup of tea {printItem "tea"} and I'll give you this golden key {printItem "key"}
 ```
 
 ## Variables
