@@ -4,7 +4,7 @@ These tips and tricks are based on pure [Bitsy 7.12](https://make.bitsy.org)
 No 3rd-party hacks.
 
 ## Basics
-[Text](Simple Text) Simple text and dialogs
+[Text](Simple\ Text) Simple text and dialogs
 
 ## Techniques
 [Cutscene dialog](Cutscene Dialog) Taking the action away from the room for the dialog, and then returning.  
