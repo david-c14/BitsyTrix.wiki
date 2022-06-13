@@ -72,6 +72,6 @@ You can print the value of variables using the `{say}` function or it's equivale
 
 ```
 This is the value of a: {say a}
-This is the number of keys you've collected {say {item "key"}}
-You can also use print {print {item "key"}}
+This is the number of keys you've collected {say {item "key"}} keys
+You can also use print {print {item "key"}} keys
 ```
