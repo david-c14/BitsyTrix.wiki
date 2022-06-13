@@ -32,7 +32,7 @@ This is a third page because of the page break
 
 ## Colours
 
-Normally the background colour of text is black, and the text itself is white. You can make colour certain parts of the text by using the `{clr1}`, `{clr2}` or `{clr3}` functions.
+Normally the background colour of text is black, and the text itself is white. You can colour certain parts of the text by using the `{clr1}`, `{clr2}` or `{clr3}` functions.
 
 ```
 {clr1}This is in the room's background colour.{clr1}
