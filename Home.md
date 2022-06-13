@@ -3,6 +3,8 @@
 These tips and tricks are based on pure [Bitsy 7.12](https://make.bitsy.org)
 No 3rd-party hacks.
 
+[Working Examples](https://david-c14.github.io/BitsyTrix/)
+
 ## Basics
 [Text](Simple-Text) Simple text and dialogs
 
