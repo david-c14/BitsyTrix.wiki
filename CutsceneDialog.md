@@ -62,3 +62,7 @@ Thank you.
 {pg}
 {exit "0" 10 7}
 ```
+
+One nice thing about this approach.  You don't need separate cutscene rooms for each possible interaction. Just one room for each character.
+
+On the other hand, you could if you prefer create one cutscene room for each interaction, with illustrations of both characters. Then you can still use the exit function to control where the dialog appears, but stay in the same room.
