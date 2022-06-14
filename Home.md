@@ -14,3 +14,8 @@ No 3rd-party hacks.
 [Cutscene dialog](Cutscene-Dialog) Taking the action away from the room for the dialog, and then returning.  
 [RPG Style Fight](RPG-Fight) A turn based fight using the dialog system.
 
+## Gotchas
+
+Things to watch out for.  
+[Exit Locks](Exit-Locks) Dialog with multiple transitions can break exit locks.
+
