@@ -18,4 +18,5 @@ No 3rd-party hacks.
 
 Things to watch out for.  
 [Exit Locks](Exit-Locks) Dialog with multiple transitions can break exit locks.
+[Pixsy Foreground and Background](Gotchas/Pixsy) Controlling Pixsy's foreground and background
 
