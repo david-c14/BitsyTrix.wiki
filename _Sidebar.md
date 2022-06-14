@@ -1,0 +1,10 @@
+- [Home](Home)
+- [Other Resources](Other-Resources)
+- Basic Bitsy
+  - [Simple Text](Simple-Text)
+- Advanced Ideas
+  - [Cutscene Dialog](Cutscene-Dialog)
+  - [RPG Style Fight](RPG-Fight)
+- Gotchas
+  - [Exit Locks](Exit-Locks)
+  - [Pixsy](Pixsy)
