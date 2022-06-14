@@ -5,9 +5,12 @@ No 3rd-party hacks.
 
 [Working Examples](https://david-c14.github.io/BitsyTrix/)
 
+[Other Resources](Other-Resources)
+
 ## Basics
 [Text](Simple-Text) Simple text and dialogs
 
-## Techniques
+## Advanced
 [Cutscene dialog](Cutscene-Dialog) Taking the action away from the room for the dialog, and then returning.  
 [RPG Style Fight](RPG-Fight) A turn based fight using the dialog system.
+
