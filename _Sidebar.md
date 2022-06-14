@@ -1,5 +1,6 @@
 - [Home](Home)
-- [Other Resources](Other-Resources)
+  - [Working Examples](https://david-c14.github.io/BitsyTrix)
+  - [Other Resources](Other-Resources)
 - Basic Bitsy
   - [Simple Text](Simple-Text)
 - Advanced Ideas
