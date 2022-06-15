@@ -8,8 +8,8 @@ No 3rd-party hacks.
 [Other Resources](Other-Resources)
 
 ## Basics
-[Text](Simple-Text) - Simple text and dialogs
-[Basic Interactions](Interactions) - Basic bitsy interactions
+[Text](Simple-Text) - Simple text and dialogs  
+[Basic Interactions](Interactions) - Basic bitsy interactions  
 
 ## Advanced
 [Cutscene dialog](Cutscene-Dialog) - Taking the action away from the room for the dialog, and then returning.  
