@@ -1,7 +1,8 @@
 # Welcome to the BitsyTrix wiki!
 
 These tips and tricks are based on pure [Bitsy 7.12](https://make.bitsy.org)
-No 3rd-party hacks.
+
+There are lots of hacks that can be used to extend the features and behaviour of bitsy; if you want to use them, [Borksy](https://ayolland.itch.io/borksy) is a good place to start. But this wiki is about using pure bitsy.
 
 [Working Examples](https://david-c14.github.io/BitsyTrix/)
 
