@@ -3,6 +3,7 @@
   - [Other Resources](Other-Resources)
 - Basic Bitsy
   - [Simple Text](Simple-Text)
+  - [Basic Interactions](Interactions)
 - Advanced Ideas
   - [Cutscene Dialog](Cutscene-Dialog)
   - [RPG Style Fight](RPG-Fight)
