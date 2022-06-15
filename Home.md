@@ -8,16 +8,17 @@ No 3rd-party hacks.
 [Other Resources](Other-Resources)
 
 ## Basics
-[Text](Simple-Text) Simple text and dialogs
+[Text](Simple-Text) - Simple text and dialogs
+[Basic Interactions](Interactions) - Basic bitsy interactions
 
 ## Advanced
-[Cutscene dialog](Cutscene-Dialog) Taking the action away from the room for the dialog, and then returning.  
-[RPG Style Fight](RPG-Fight) A turn based fight using the dialog system.
+[Cutscene dialog](Cutscene-Dialog) - Taking the action away from the room for the dialog, and then returning.  
+[RPG Style Fight](RPG-Fight) - A turn based fight using the dialog system.
 
 ## Gotchas
 
 Things to watch out for.
 
-[Exit Locks](Exit-Locks) Dialog with multiple transitions can break exit locks.  
-[Pixsy Foreground and Background](Pixsy) Controlling Pixsy's foreground and background
+[Exit Locks](Exit-Locks) - Dialog with multiple transitions can break exit locks.  
+[Pixsy Foreground and Background](Pixsy) - Controlling Pixsy's foreground and background
 
