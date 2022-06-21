@@ -14,7 +14,8 @@ There are lots of hacks that can be used to extend the features and behaviour of
 
 ## Advanced
 [Cutscene dialog](Cutscene-Dialog) - Taking the action away from the room for the dialog, and then returning.  
-[RPG Style Fight](RPG-Fight) - A turn based fight using the dialog system.
+[RPG Style Fight](RPG-Fight) - A turn based fight using the dialog system.  
+[Start and End Colours](Stand-and-End-Colours) - Controlling the background colour at the start and end of the game.
 
 ## Gotchas
 
