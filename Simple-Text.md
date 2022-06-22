@@ -1,5 +1,7 @@
 # Simple Text and Dialogs
 
+Bitsy 7.12
+
 [[https://david-c14.github.io/BitsyTrix/simple_text.gif|alt=Simple Text]]
 
 Play a working demonstration [here](https://david-c14.github.io/BitsyTrix/simple_text.html)
