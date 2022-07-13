@@ -8,6 +8,8 @@ There are lots of hacks that can be used to extend the features and behaviour of
 
 [Other Resources](Other-Resources)
 
+[GameData Format](GameData-Format)
+
 ## Basics
 [Text](Simple-Text) - Simple text and dialogs  
 [Basic Interactions](Interactions) - Basic bitsy interactions  
