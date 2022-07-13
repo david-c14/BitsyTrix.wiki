@@ -1,6 +1,7 @@
 - [Home](Home)
   - [Working Examples](https://david-c14.github.io/BitsyTrix)
   - [Other Resources](Other-Resources)
+  - [GameData Format](GameData-format)
 - Basic Bitsy
   - [Simple Text](Simple-Text)
   - [Basic Interactions](Interactions)
