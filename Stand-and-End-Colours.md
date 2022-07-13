@@ -1,5 +1,5 @@
 # Controlling the background colour at the start and end of a game
-Bitsy 7.12
+Bitsy 8.0
 
 [[https://david-c14.github.io/BitsyTrix/colours1.gif|alt=Start and End Colours]]
 
@@ -39,4 +39,16 @@ Here I've used page breaks so that the colour changes occur when the player move
 
 ```
 {exit "2" 0 0}Time {exit "3" 0 0}en{exit "4" 0 0}ough {exit "5" 0 0}to {exit "6" 0 0}die{exit "7" 0 0}
+```
+
+In bitsy 8.0 you can now change the palette of the current room from within a dialog. So we can achieve the same fade out using just a range of palettes, without having separate rooms. Our fade out dialog now looks like this:
+
+```
+{exit "2" 0 0}Do not go gentle
+{pg}{pal "4"}into that good night.
+{pg}{pal "5"}Rage,
+{pg}{pal "6"}rage
+{pg}{pal "7"}against the dying of the light.
+{pg}{pal "8"}{clr1}fin{clr1}
+{pg}
 ```
