@@ -1,5 +1,5 @@
 # An RPG style fight
-Bitsy 7.12
+Bitsy 8.0
 
 [[https://david-c14.github.io/BitsyTrix/fight.gif|alt=fighting]]
 
