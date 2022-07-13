@@ -1,4 +1,4 @@
-Bitsy saves it's gamedata in a text format. Usually this is stored in a `<script>` tag inside your game's html
+Bitsy saves its gamedata in a text format. Usually this is stored in a `<script>` tag inside your game's html
 
 The file content is divided into objects, separated by blank lines. 
 
