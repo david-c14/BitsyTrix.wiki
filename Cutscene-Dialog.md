@@ -1,5 +1,5 @@
 # Adding a dialog in a cutscene style.
-Bitsy 7.12
+Bitsy 8.0
 
 [[https://david-c14.github.io/BitsyTrix/cutscene.gif|alt=cutscene]]
 
@@ -31,7 +31,7 @@ The dialog is structured like this: -
 
 When you specify the exit function in a dialog, you can also specify the location in the destination room. 
 
-Bitsy's dialog system always tries to ensure that the dialog doesn't appear over the avatar.  So if you place your avatar at the bottom of the room, the dialog text will appear at the top. And if you place your avatar at the top, the dialog text will be at the bottom.
+In version 7, Bitsy's dialog system always tries to ensure that the dialog doesn't appear over the avatar.  So if you place your avatar at the bottom of the room, the dialog text will appear at the top. And if you place your avatar at the top, the dialog text will be at the bottom. That is no longer the case with version 8.
 
 If you make your second and third palette colors the same, you can hide your avatar in the dialog rooms.
 
