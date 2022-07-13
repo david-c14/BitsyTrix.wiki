@@ -1,6 +1,6 @@
 # Simple Text and Dialogs
 
-Bitsy 7.12
+Bitsy 8.0
 
 [[https://david-c14.github.io/BitsyTrix/simple_text.gif|alt=Simple Text]]
 
@@ -36,13 +36,15 @@ This is a third page because of the page break
 
 ## Colours
 
-Normally the background colour of text is black, and the text itself is white. You can colour certain parts of the text by using the `{clr1}`, `{clr2}` or `{clr3}` functions.
+Normally the background colour of text is black, and the text itself is white. You can colour certain parts of the text by using the `{clr}` functions.
 
 ```
-{clr1}This is in the room's background colour.{clr1}
-{clr2}This is in the room's foreground colour, used for tiles.{clr2}
-{clr3}This is in the room's sprite colour, used for sprites and items.{clr3}
+{clr 1}This is in the room's background colour.{/clr}
+{clr 2}This is in the room's foreground colour, used for tiles.{/clr}
+{clr 3}This is in the room's sprite colour, used for sprites and items.{/clr}
 ```
+
+If your palette has more than 3 colours in it,  you can use those as well, just with the appropriate number
 
 ## Effects
 
