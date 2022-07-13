@@ -8,6 +8,7 @@
 - Advanced Ideas
   - [Cutscene Dialog](Cutscene-Dialog)
   - [RPG Style Fight](RPG-Fight)
+  - [Start and End Colours](Start-and-End-Colours)
 - Gotchas
   - [Exit Locks](Exit-Locks)
   - [Pixsy](Pixsy)
