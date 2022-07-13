@@ -39,7 +39,7 @@ You strike at the {wvy}ghost{wvy}{pg}{shuffle
   - You do 12 points of damage{ghost = ghost - 12}
 }{
   - {ghost} < 1 ?
-    {pg}You have killed the {wvy}ghost{wvy}{exit "1" 8 7 "fade_w"}
+    {pg}You have killed the {wvy}ghost{wvy}{exit "1" 7 7 "fade_w"}
   - else ?
     {pg}The {wvy}ghost{wvy} attacks you{pg}{shuffle
       - And misses
